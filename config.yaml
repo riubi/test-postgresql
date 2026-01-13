@@ -1,0 +1,5 @@
+dbname: taxopark
+user: postgres
+password: postgres
+host: localhost
+dbtableprefix: "public."
