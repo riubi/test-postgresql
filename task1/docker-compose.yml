@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: taxopark
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./taxopark.sql:/docker-entrypoint-initdb.d/taxopark.sql
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
+
